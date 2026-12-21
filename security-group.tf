@@ -1,5 +1,5 @@
 resource "aws_security_group" "main" {
-  name = "my-sg"
+  name   = "my-sg"
   vpc_id = aws_vpc.main.id
   ingress {
     from_port   = 80

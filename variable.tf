@@ -17,8 +17,8 @@ variable "AWS_REGION" {
 }
 variable "aws_instances_details" {
   type = map(object({
-    name              = string
-    instance_type     = string
-    ami               = string
+    name          = string
+    instance_type = string
+    ami           = string
   }))
 }
