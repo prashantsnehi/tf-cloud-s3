@@ -2,9 +2,7 @@ resource "aws_instance" "myserver" {
   # for_each = {
   #   for idx, subnet in aws_subnet.subnets : subnet.id => subnet
   # }
-  # count = length(aws_subnet.subnets)
-  count = var.aws_instances_details["ubuntu"].count
-
+  count         = length(aws_subnet.subnets)
   ami           = var.aws_instances_details["ubuntu"].ami
   instance_type = var.aws_instances_details["ubuntu"].instance_type
   # availability_zone = "${var.AWS_REGION}a"
